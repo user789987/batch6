@@ -1,1 +1,2 @@
-# batch6
+# batch 6
+local part
