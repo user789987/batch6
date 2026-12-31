@@ -1,61 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>Document</title>
-    <style>
-      h1 {
-        text-align: center;
-      }
-      .container{
-        height: 200px;
-        width: 200px;
-        margin: 150px auto;
-        position: relative;
-      }
-      .it{
-        border: 3px solid black;
-        height: inherit;
-        width: inherit;
-        position: absolute;
-      }
-      #id1{
-        top: 130px;
-        left: 130px;
-        background-color: sandybrown;
-        z-index: 16;
-      }
-      #id2{
-        top: 130px;
-        right: 130px;
-        background-color: lightgray;
-      }
-      #id3{top: -130px;
-        left: -130px;
-        z-index: 9;
-        background-color: magenta;
-      }
-      #id4{
-        top: -130px;
-        right: -130px;
-        z-index: 2;
-        background-color: lightskyblue;
-      }
-      #id5{
-        background-color: lime;
-        z-index: 15;
-      }
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    h1{
+      text-align: center;
+    }
+    .container{
+      height: 200px;
+      width: 200px;
+      margin: 150px auto;
+      position: relative;
 
-    </style>
-  </head>
-  <body>
-    <h1>Z Index</h1>
+    }
+    .it{
+      border: 3px solid black;
+      height: inherit;
+      width: inherit;
+      position: absolute;
+    }
 
-    <div class="container">
-      <div class="it" id="id1">Box 1</div>
-      <div class="it" id="id2">Box 2</div>
-      <div class="it" id="id3">Box 3</div>
-      <div class="it" id="id4">Box 4</div>
-      <div class="it" id="id5">Box 5</div>
-    </div>
-  </body>
+    #id1{
+      background-color: red;
+      top:120px;
+      left: 120px;
+    }
+    #id2{
+      background-color: green;
+      top:120px;
+      left:-120px;
+      z-index: 1;
+    }
+     #id3{
+      background-color: rgb(19, 0, 128);
+      top:-120px;
+      left:120px;
+      z-index: 3;
+    }
+     #id4{
+      background-color:yellow;
+      top:-120px;
+      left:-120px;
+    }
+     #id5{
+      background-color:rgb(246, 246, 243);
+      z-index: 2;
+      
+    }
+
+
+  </style>
+</head>
+<body>
+  <h1>Z Index</h1>
+  <!-- div.it#id$*5 -->
+  <div class="container">
+     <div class="it" id="id1">Box 1</div>
+   <div class="it" id="id2">Box 2</div>
+   <div class="it" id="id3">Box 3</div>
+   <div class="it" id="id4">Box 4</div>
+   <div class="it" id="id5">Box 5</div>
+  </div>
+</body>
 </html>
